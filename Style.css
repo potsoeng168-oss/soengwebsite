@@ -1,0 +1,97 @@
+/* Basic styles for the main website */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f6fc;
+    color: #222;
+}
+
+header {
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+}
+
+header img {
+    width: 105px;
+    height: auto;
+}
+
+header h1 {
+    color: #123b78;
+    margin: 8px 0 4px;
+}
+
+header p {
+    margin: 5px;
+}
+
+nav {
+    background-color: #123b78;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+main {
+    padding: 15px;
+}
+
+iframe {
+    width: 100%;
+    height: 390px;
+    border: 2px solid #123b78;
+    background-color: white;
+}
+
+footer {
+    text-align: center;
+    background-color: #123b78;
+    color: white;
+    padding: 8px;
+}
+
+/* Styles for pages displayed inside the iframe */
+.page {
+    margin: 20px;
+    background-color: white;
+}
+
+.page h2 {
+    color: #123b78;
+}
+
+.page h3 {
+    color: #24569b;
+}
+
+.page li {
+    margin: 8px 0;
+}
+
+.welcome-logo {
+    width: 115px;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    iframe {
+        height: 450px;
+    }
+}
